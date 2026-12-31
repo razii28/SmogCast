@@ -1,0 +1,21 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*firebase-adminsdk*.json
+*serviceAccount*.json
+
+# Dependencies & Build Outputs
+node_modules/
+dist/
+build/
+
+# Local SQLite Database
+backend/data/*.db
+backend/data/*.db-wal
+backend/data/*.db-shm
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
